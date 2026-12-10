@@ -13,4 +13,6 @@ I work on computer vision and embedded AI, from dataset to running hardware, and
 
 **Tools:** Python · OpenCV · Ultralytics YOLO · Roboflow · Edge Impulse · Jetson Nano · Arduino · React · TypeScript · Supabase · Fusion 360
 
+**Portfolio:** [thanaphatratip-hub.github.io](https://thanaphatratip-hub.github.io) (project demos, videos and write-ups)
+
 **Contact:** thanaphatra.tip@gmail.com · [LinkedIn](https://www.linkedin.com/in/thanaphatra-tipchanyavatra/)
